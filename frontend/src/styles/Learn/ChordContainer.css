@@ -1,0 +1,67 @@
+*{
+   font-family: "Inter", sans-serif;
+}
+.chord-container{
+  display: flex;
+  flex-direction: column;
+  width: 600px;
+  background-color: rgb(65, 65, 65);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+.chord-header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.chord-body{
+  display: flex;
+  flex-direction: row;
+  color: white;
+  font-weight: thin;
+  font-style: italic;
+  font-size: 1.4em;
+  gap: 5px;
+  margin: 22px 0 0 0;
+  justify-content: space-between;
+  align-items: center;
+}
+.chord-container:hover{
+  transform: scale(1.05);
+}
+.chords-list{
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.filled-star-2 {
+  color: gold;
+  transition: color 0.2s;
+  font-size: 2rem;
+}
+.empty-star-2 {
+  color: lightgray;
+  transition: color 0.2s;
+  font-size: 2rem;
+}
+.game-title{
+  color: white;
+  font-size: 2rem;
+  margin: 0;
+}
+.star {
+  font-size: 24px; /* Adjust size as needed */
+  margin-right: 4px; /* Space between stars */
+  cursor: pointer;
+}
+.scores{
+  display: flex;
+  align-items: center;
+  color: white;
+  font-size: 1.5em;
+  gap: 8px;
+}

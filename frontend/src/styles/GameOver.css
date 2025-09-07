@@ -1,0 +1,99 @@
+.filled-star {
+  color: gold;
+  transition: color 0.2s;
+  font-size: 5rem;
+  margin: 0 4px;
+}
+
+.empty-star {
+  color: lightgray;
+  transition: color 0.2s;
+  font-size: 5rem;
+  margin: 0 4px;
+}
+.stars-container{
+    display: flex;
+    flex-direction: row;
+    gap: 3rem;
+    margin-bottom: 35px;
+}
+.game-over-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    min-height: 100vh; /* Fill the viewport vertically */
+    width: 100vw;      /* Fill the viewport horizontally */
+    position: fixed;   /* Ensure it overlays the whole screen */
+    top: 0;
+    left: 0;
+    background: rgba(0,0,0,0.7); /* Optional: dark overlay */
+}
+.current-score-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 16px;
+    font-size: 3em;
+
+}
+.high-score-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 16px;
+    font-size: 3em;
+}
+.current-score-label{
+    margin: 0;
+}
+.high-score-label{
+    margin: 0;
+}
+.current-score,
+.current-high-score {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+}
+.buttons-contatiner{
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+}
+.start-over{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 18px; 
+    cursor: pointer;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+.home{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: none;
+    background-color: #3681b6;
+    color: white;
+    font-size: 18px; 
+    cursor: pointer;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+.home-icon{
+    font-size: 38px;
+}
+.start-over-icon{
+    font-size: 38px;
+}

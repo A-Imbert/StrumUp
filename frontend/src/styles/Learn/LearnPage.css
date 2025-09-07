@@ -1,0 +1,19 @@
+.learn-chords-container {
+    display: flex;
+    flex-wrap: wrap;
+    flex: 0 0 calc(50% - 10px);
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    text-align: center;
+    gap: 20px;
+}
+.learn-title{
+    font-size: 3em;
+    color: white;
+    text-align: center;
+    margin: 50px 0px;
+}
+.game-body-container{
+    margin-bottom: 100px;
+}
